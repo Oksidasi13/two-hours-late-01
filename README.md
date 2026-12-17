@@ -16,3 +16,5 @@ node main.ts
 
 Writes `entry.txt` to `$MAKEFUN_OUTPUT_DIR` (default `/output`).
 Node standard library only, no dependencies.
+
+Bounty: https://make.fun/bounty/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3
